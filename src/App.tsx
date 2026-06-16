@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Analytics } from '@vercel/analytics/react'; // تم إضافة هذا السطر
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from './components/Header';
 import SidebarFilters from './components/SidebarFilters';
 import ListingCard from './components/ListingCard';
@@ -119,7 +120,8 @@ export default function App() {
   return (
     <div className="min-h-screen text-slate-800 flex flex-col font-sans" id="app-root-container">
       {/* المكون الجديد للإحصائيات */}
-      <Analytics /> 
+      <Analytics />
+      <SpeedInsights /> 
       
       <Header 
         view={view} 
