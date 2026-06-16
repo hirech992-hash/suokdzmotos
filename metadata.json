@@ -1,0 +1,6 @@
+{
+  "name": "Souk Moto DZ",
+  "description": "سوق إلكتروني لإعلانات الدراجات النارية في الجزائر - بيع، شراء وتصفح الدراجات مع فلترة متقدمة حسب السعر، الولاية، والحالة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
